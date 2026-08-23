@@ -13,6 +13,7 @@ The agent can inspect and modify files in a web project, run approved terminal c
 * Restrict file access to the project directory
 * Automatically send tool results back to the model
 * Test changes with the project's build command
+* Configurable project directory
 
 ## Tech Stack
 
@@ -43,6 +44,12 @@ Create a `.env` file and add your OpenAI API key:
 OPENAI_API_KEY=your_api_key_here
 ```
 
+Set the project directory in `agent.py`:
+
+```python
+PROJECT_DIR = "web"
+```
+
 Run the agent:
 
 ```bash
@@ -60,7 +67,7 @@ The agent has access to:
 
 ## Security
 
-File access is restricted to the designated project directory, and terminal commands are limited to an approved list.
+File access is restricted to the configured project directory, and terminal commands are limited to an approved list.
 
 ## Example
 
